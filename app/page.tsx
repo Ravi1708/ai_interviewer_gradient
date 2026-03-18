@@ -1,6 +1,6 @@
-"use client";
+"use client"
 
-import { useRouter } from "next/navigation";
+import { useRouter } from "next/navigation"
 import {
 	ArrowRight,
 	BrainCircuit,
@@ -12,8 +12,8 @@ import {
 	Sparkles,
 	Target,
 	Zap,
-} from "lucide-react";
-import { Button } from "@/components/ui/button";
+} from "lucide-react"
+import { Button } from "@/components/ui/button"
 
 const valueProps = [
 	{
@@ -34,7 +34,7 @@ const valueProps = [
 			"See skill gaps, coverage signals, and improvement prompts you can use before the real interview.",
 		icon: Radar,
 	},
-];
+]
 
 const steps = [
 	{
@@ -61,7 +61,7 @@ const steps = [
 		description:
 			"Finish with an actionable report showing overall performance, JD coverage, and where your answers need more structure.",
 	},
-];
+]
 
 const capabilities = [
 	{
@@ -100,25 +100,25 @@ const capabilities = [
 			"Summarizes what you did well, what you missed, and how closely your responses map to the target role.",
 		icon: LineChart,
 	},
-];
+]
 
 const scoreBreakdown = [
 	{ label: "Technical relevance", value: 82 },
 	{ label: "Completeness", value: 74 },
 	{ label: "Clarity", value: 78 },
 	{ label: "JD alignment", value: 69 },
-];
+]
 
-const coveredKeywords = ["Node.js", "REST APIs", "System design", "Ownership"];
-const missingKeywords = ["Docker", "CI/CD", "Testing strategy"];
+const coveredKeywords = ["Node.js", "REST APIs", "System design", "Ownership"]
+const missingKeywords = ["Docker", "CI/CD", "Testing strategy"]
 
 export default function LandingPage() {
-	const router = useRouter();
+	const router = useRouter()
 
 	function scrollToSection(sectionId: string) {
-		const section = document.getElementById(sectionId);
-		if (!section) return;
-		section.scrollIntoView({ behavior: "smooth", block: "start" });
+		const section = document.getElementById(sectionId)
+		if (!section) return
+		section.scrollIntoView({ behavior: "smooth", block: "start" })
 	}
 
 	return (
@@ -130,25 +130,20 @@ export default function LandingPage() {
 					<section className="grid gap-10 py-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:py-16">
 						<div className="max-w-3xl">
 							<div className="mb-6 inline-flex items-center gap-2 rounded-full border border-sky-200 bg-white/85 px-4 py-2 text-sm font-medium text-sky-900 shadow-sm backdrop-blur dark:border-sky-900/60 dark:bg-slate-900/70 dark:text-sky-200">
-								<Sparkles
-									className="h-4 w-4"
-									aria-hidden="true"
-								/>
-								Built to help you practice better and get
-								actionable feedback
+								<Sparkles className="h-4 w-4" aria-hidden="true" />
+								Built to help you practice better and get actionable feedback
 							</div>
 
 							<h1 className="max-w-4xl text-5xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-6xl lg:text-7xl dark:text-white">
-								Turn a resume and job description into a
-								high-pressure mock interview.
+								Turn a resume and job description into a high-pressure mock
+								interview.
 							</h1>
 
 							<p className="mt-6 max-w-2xl text-lg leading-8 text-slate-700 sm:text-xl dark:text-slate-300">
-								Practice for real interviews with AI-powered
-								feedback and insights. No more generic question
-								banks or vague advice — get a tailored
-								experience that helps you improve where it
-								actually matters.
+								Practice for real interviews with AI-powered feedback and
+								insights. No more generic question banks or vague advice — get a
+								tailored experience that helps you improve where it actually
+								matters.
 							</p>
 
 							<div className="mt-8 flex flex-col gap-4 sm:flex-row">
@@ -158,10 +153,7 @@ export default function LandingPage() {
 									className="rounded-full bg-slate-950 py-8 font-bold px-7 text-base text-white shadow-xl shadow-sky-200/60 hover:bg-slate-800 dark:bg-sky-400 dark:text-slate-950 dark:shadow-sky-900/40 dark:hover:bg-sky-300"
 								>
 									Start Mock Interview
-									<ArrowRight
-										className="h-4 w-4"
-										aria-hidden="true"
-									/>
+									<ArrowRight className="h-4 w-4" aria-hidden="true" />
 								</Button>
 							</div>
 
@@ -235,26 +227,17 @@ export default function LandingPage() {
 
 										<div className="grid gap-3 sm:grid-cols-2">
 											<div className="rounded-2xl bg-white/8 p-4">
-												<p className="text-sm text-slate-300">
-													Question fit
-												</p>
-												<p className="mt-2 text-3xl font-semibold">
-													92%
-												</p>
+												<p className="text-sm text-slate-300">Question fit</p>
+												<p className="mt-2 text-3xl font-semibold">92%</p>
 												<p className="mt-1 text-xs text-slate-400">
 													based on resume + JD overlap
 												</p>
 											</div>
 											<div className="rounded-2xl bg-white/8 p-4">
-												<p className="text-sm text-slate-300">
-													Report depth
-												</p>
-												<p className="mt-2 text-3xl font-semibold">
-													78%
-												</p>
+												<p className="text-sm text-slate-300">Report depth</p>
+												<p className="mt-2 text-3xl font-semibold">78%</p>
 												<p className="mt-1 text-xs text-slate-400">
-													relevance, clarity,
-													confidence, and more
+													relevance, clarity, confidence, and more
 												</p>
 											</div>
 										</div>
@@ -264,10 +247,8 @@ export default function LandingPage() {
 												Realistic Interview Experience
 											</p>
 											<p className="mt-2 text-sm leading-6 text-slate-200">
-												It shows a complete loop:
-												candidate context in, realistic
-												interview out, measurable
-												coaching back.
+												It shows a complete loop: candidate context in,
+												realistic interview out, measurable coaching back.
 											</p>
 										</div>
 									</div>
@@ -278,17 +259,14 @@ export default function LandingPage() {
 
 					<section className="grid gap-4 md:grid-cols-3">
 						{valueProps.map((item) => {
-							const Icon = item.icon;
+							const Icon = item.icon
 							return (
 								<article
 									key={item.title}
 									className="rounded-[1.75rem] border border-white/80 bg-white/80 p-6 shadow-lg shadow-slate-200/50 backdrop-blur dark:border-slate-800 dark:bg-slate-900/65 dark:shadow-none"
 								>
 									<div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-100 text-sky-700 dark:bg-sky-950/80 dark:text-sky-300">
-										<Icon
-											className="h-5 w-5"
-											aria-hidden="true"
-										/>
+										<Icon className="h-5 w-5" aria-hidden="true" />
 									</div>
 									<h2 className="mt-5 text-xl font-semibold text-slate-950 dark:text-white">
 										{item.title}
@@ -297,7 +275,7 @@ export default function LandingPage() {
 										{item.description}
 									</p>
 								</article>
-							);
+							)
 						})}
 					</section>
 
@@ -310,17 +288,14 @@ export default function LandingPage() {
 
 						<div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
 							{capabilities.map((feature) => {
-								const Icon = feature.icon;
+								const Icon = feature.icon
 								return (
 									<article
 										key={feature.title}
 										className="rounded-[1.75rem] border border-white/80 bg-white/85 p-6 shadow-lg shadow-slate-200/50 backdrop-blur transition-transform duration-200 hover:-translate-y-1 dark:border-slate-800 dark:bg-slate-900/65 dark:shadow-none"
 									>
 										<div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-950 text-white dark:bg-sky-400 dark:text-slate-950">
-											<Icon
-												className="h-5 w-5"
-												aria-hidden="true"
-											/>
+											<Icon className="h-5 w-5" aria-hidden="true" />
 										</div>
 										<h3 className="mt-5 text-xl font-semibold text-slate-950 dark:text-white">
 											{feature.title}
@@ -329,7 +304,7 @@ export default function LandingPage() {
 											{feature.description}
 										</p>
 									</article>
-								);
+								)
 							})}
 						</div>
 					</section>
@@ -337,48 +312,40 @@ export default function LandingPage() {
 					<section className="grid gap-6 lg:grid-cols-[0.92fr_1.08fr]">
 						<div className="rounded-[2rem] border border-slate-200/80 bg-slate-950 p-8 text-white shadow-2xl shadow-sky-200/60 dark:border-slate-800 dark:shadow-none">
 							<h2 className="mt-3 text-3xl font-semibold tracking-tight">
-								A report that tells you exactly what to fix
-								before interview day.
+								A report that tells you exactly what to fix before interview
+								day.
 							</h2>
 							<p className="mt-4 text-base leading-8 text-slate-300">
-								The outcome is not just a score. It is a
-								coaching surface with breakdowns, coverage
-								signals, and concrete improvement direction.
+								The outcome is not just a score. It is a coaching surface with
+								breakdowns, coverage signals, and concrete improvement
+								direction.
 							</p>
 
 							<div className="mt-8 space-y-4">
 								<div className="rounded-[1.5rem] bg-white/8 p-5">
-									<p className="text-sm text-slate-300">
-										Overall score
-									</p>
+									<p className="text-sm text-slate-300">Overall score</p>
 									<div className="mt-3 flex items-end gap-2">
 										<span className="text-5xl font-semibold text-white">
 											78
 										</span>
-										<span className="pb-1 text-base text-slate-400">
-											/ 100
-										</span>
+										<span className="pb-1 text-base text-slate-400">/ 100</span>
 									</div>
 									<p className="mt-2 text-sm text-emerald-300">
-										Strong foundation with room to improve
-										JD alignment
+										Strong foundation with room to improve JD alignment
 									</p>
 								</div>
 
 								<div className="rounded-[1.5rem] bg-white/8 p-5">
 									<ul className="mt-3 space-y-2 text-sm leading-7 text-slate-200">
 										<li>
-											Use more concrete project examples
-											when explaining impact.
+											Use more concrete project examples when explaining impact.
 										</li>
 										<li>
-											Mention scalability trade-offs
-											instead of only implementation
-											steps.
+											Mention scalability trade-offs instead of only
+											implementation steps.
 										</li>
 										<li>
-											Address missing JD keywords directly
-											in technical answers.
+											Address missing JD keywords directly in technical answers.
 										</li>
 									</ul>
 								</div>
@@ -452,10 +419,9 @@ export default function LandingPage() {
 									Why this matters
 								</p>
 								<p className="mt-2 text-sm leading-7 text-slate-700 dark:text-slate-300">
-									A good product does not stop at generating
-									questions. It closes the loop by translating
-									performance into next actions the candidate
-									can actually use.
+									A good product does not stop at generating questions. It
+									closes the loop by translating performance into next actions
+									the candidate can actually use.
 								</p>
 							</div>
 						</div>
@@ -473,9 +439,10 @@ export default function LandingPage() {
 								>
 									Ravi
 								</a>
-								. Built with Next.js, Tailwind CSS, and DigitalOcean Gradient AI.{" "}
+								. Built with Next.js, Tailwind CSS, and DigitalOcean Gradient
+								AI.{" "}
 								<a
-									href="https://github.com/Ravi1708/ai-interview-trainer-hackathon"
+									href="https://github.com/Ravi1708/ai_interviewer_gradient"
 									target="_blank"
 									rel="noopener noreferrer"
 									className="font-medium text-sky-600 hover:underline dark:text-sky-400"
@@ -488,5 +455,5 @@ export default function LandingPage() {
 				</main>
 			</div>
 		</div>
-	);
+	)
 }
