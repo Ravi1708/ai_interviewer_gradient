@@ -1,0 +1,1053 @@
+[
+  {
+    "sessionId": "d25c3e62-d5e3-4761-806f-23e1f7cb7730",
+    "anonymousUserId": "2f3823e5-c1d4-4e70-b365-e4ad86ec9aea",
+    "createdAt": "2026-03-18T17:04:26.736Z",
+    "roleTitle": "Frontend Engineer",
+    "interviewMode": "text",
+    "skillProfile": {
+      "roleTitle": "Frontend Engineer",
+      "keySkills": [
+        {
+          "name": "React.js",
+          "proficiencyIndicator": "expert",
+          "evidence": "3+ years of experience, led migration from CRA to Next.js App Router, and built reusable React components"
+        },
+        {
+          "name": "TypeScript",
+          "proficiencyIndicator": "advanced",
+          "evidence": "Built applications with TypeScript for SaaS products, indicating strong understanding of the language"
+        },
+        {
+          "name": "JavaScript (ES6+)",
+          "proficiencyIndicator": "expert",
+          "evidence": "3+ years of experience in JavaScript, including development of checkout flows and lazy loading"
+        },
+        {
+          "name": "Next.js",
+          "proficiencyIndicator": "advanced",
+          "evidence": "Led migration from CRA to Next.js App Router, indicating strong understanding of Next.js"
+        },
+        {
+          "name": "Redux Toolkit",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Implemented Redux with analytics instrumentation, but no specific mention of advanced Redux usage"
+        },
+        {
+          "name": "React Query",
+          "proficiencyIndicator": "advanced",
+          "evidence": "Introduced React Query caching strategies, indicating strong understanding of the library"
+        },
+        {
+          "name": "Tailwind CSS",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Built a design-system layer with Tailwind primitives, but no specific mention of advanced Tailwind usage"
+        },
+        {
+          "name": "Jest",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Used Jest for testing, but no specific mention of advanced Jest usage"
+        },
+        {
+          "name": "React Testing Library",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Used React Testing Library for testing, but no specific mention of advanced usage"
+        },
+        {
+          "name": "Git",
+          "proficiencyIndicator": "expert",
+          "evidence": "Mentioned CI/CD, indicating strong understanding of version control and deployment practices"
+        },
+        {
+          "name": "CI/CD",
+          "proficiencyIndicator": "expert",
+          "evidence": "Mentioned CI/CD, indicating strong understanding of deployment practices"
+        }
+      ],
+      "experienceLevel": "mid-level",
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Next.js",
+        "Redux Toolkit",
+        "React Query",
+        "Tailwind CSS",
+        "Jest",
+        "React Testing Library",
+        "Git",
+        "CI/CD"
+      ],
+      "notableProjects": [
+        "Interview Coach UI",
+        "Component Playground"
+      ],
+      "strengths": [
+        "Strong understanding of React and Next.js",
+        "Experience with TypeScript and JavaScript (ES6+)",
+        "Ability to optimize performance and reduce page load time"
+      ],
+      "likelyWeakAreas": [
+        "Limited experience with advanced Redux usage",
+        "Limited experience with advanced Tailwind CSS usage",
+        "Limited experience with advanced Jest usage"
+      ]
+    },
+    "jdProfile": {
+      "requiredSkills": [
+        {
+          "name": "Strong React.js fundamentals (hooks, lifecycle, state management)",
+          "priorityWeight": 10
+        },
+        {
+          "name": "TypeScript proficiency",
+          "priorityWeight": 10
+        },
+        {
+          "name": "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+          "priorityWeight": 9
+        },
+        {
+          "name": "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+          "priorityWeight": 9
+        },
+        {
+          "name": "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+          "priorityWeight": 8
+        },
+        {
+          "name": "Experience building dashboards or data visualization components",
+          "priorityWeight": 8
+        },
+        {
+          "name": "Understanding of multi-tenant SaaS architecture and security considerations",
+          "priorityWeight": 7
+        },
+        {
+          "name": "Knowledge of unit/integration testing and code review",
+          "priorityWeight": 6
+        },
+        {
+          "name": "Experience with data visualization for large datasets",
+          "priorityWeight": 5
+        },
+        {
+          "name": "Familiarity with CI/CD workflows, frontend observability, and error tracking",
+          "priorityWeight": 4
+        },
+        {
+          "name": "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)",
+          "priorityWeight": 3
+        }
+      ],
+      "seniorityLevel": "Mid-Level (2-5 years of experience)",
+      "domainExpectations": [
+        "B2B SaaS",
+        "Analytics",
+        "Enterprise Software"
+      ],
+      "interviewTopicPriorities": [
+        "React.js fundamentals and TypeScript",
+        "Next.js, REST API integration, and GraphQL",
+        "Testing and code review",
+        "Accessibility and responsive design",
+        "Data visualization and multi-tenant SaaS architecture",
+        "CI/CD workflows and frontend observability",
+        "Enterprise security standards and compliance"
+      ]
+    },
+    "questionPlan": {
+      "questions": [
+        {
+          "id": "b76a1683-f30d-4979-a2be-074c2d7256df",
+          "text": "Can you tell me about a time when you had to work with a cross-functional team to deliver a feature? How did you ensure that everyone's needs were met?",
+          "category": "hr",
+          "orderIndex": 0
+        },
+        {
+          "id": "924955e6-7d8d-4610-8bb2-1a2d10d6f11d",
+          "text": "How do you handle feedback or criticism on your work? Can you give an example from your previous experience?",
+          "category": "hr",
+          "orderIndex": 1
+        },
+        {
+          "id": "21bb0d71-a139-43ff-9e29-cc5d430e1559",
+          "text": "What are your long-term career goals, and how does this role align with your aspirations?",
+          "category": "hr",
+          "orderIndex": 2
+        },
+        {
+          "id": "66bda93b-c768-4f9c-b7a7-52df2523a124",
+          "text": "Can you explain the differences between React Query and Redux Toolkit? When would you choose to use each?",
+          "category": "technical",
+          "orderIndex": 3
+        },
+        {
+          "id": "230874bb-22f0-47ee-b02a-2884d833f96e",
+          "text": "How would you optimize the rendering performance of a complex React component tree? Can you walk me through your thought process?",
+          "category": "technical",
+          "orderIndex": 4
+        },
+        {
+          "id": "c1079005-6975-46a1-ac5b-4be0c6cf3f89",
+          "text": "Suppose you're building a data visualization component that needs to handle large datasets. How would you implement caching and pagination strategies to improve performance?",
+          "category": "technical",
+          "orderIndex": 5
+        },
+        {
+          "id": "2d3d97a9-104d-4f5f-8161-e8628d755ac3",
+          "text": "Tell me about a time when you encountered a performance issue in a React application. How did you diagnose and resolve the problem?",
+          "category": "situational_behavioral",
+          "orderIndex": 6
+        },
+        {
+          "id": "c8b973d9-4cf4-430d-b40d-a546b5114b70",
+          "text": "Can you describe a situation where you had to refactor a large codebase to improve maintainability and scalability? What strategies did you use?",
+          "category": "situational_behavioral",
+          "orderIndex": 7
+        },
+        {
+          "id": "e7e59559-1560-4803-b181-352938f204bc",
+          "text": "How would you approach building a reusable UI component library for a SaaS product? Can you walk me through your design process?",
+          "category": "situational_behavioral",
+          "orderIndex": 8
+        }
+      ],
+      "hrCount": 3,
+      "technicalCount": 3,
+      "situationalBehavioralCount": 3
+    },
+    "answers": [
+      {
+        "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+        "answerText": "Yes, I’ve worked extensively with cross-functional teams, especially while building SaaS products.\n\nOne example was during the development of an ecommerce SaaS platform (similar to Shopify). We had to deliver a subscription billing feature that involved multiple stakeholders — product managers, frontend developers, backend engineers, and the finance team."
+      },
+      {
+        "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+        "answerText": "Yes, I’ve worked extensively with cross-functional teams, especially while building SaaS products.\n\nOne example was during the development of an ecommerce SaaS platform (similar to Shopify). We had to deliver a subscription billing feature that involved multiple stakeholders — product managers, frontend developers, backend engineers, and the finance team."
+      },
+      {
+        "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+        "answerText": "Yes, I’ve worked extensively with cross-functional teams, especially while building SaaS products.\n\nOne example was during the development of an ecommerce SaaS platform (similar to Shopify). We had to deliver a subscription billing feature that involved multiple stakeholders — product managers, frontend developers, backend engineers, and the finance team."
+      },
+      {
+        "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+        "answerText": "Yes, I’ve worked extensively with cross-functional teams, especially while building SaaS products.\n\nOne example was during the development of an ecommerce SaaS platform (similar to Shopify). We had to deliver a subscription billing feature that involved multiple stakeholders — product managers, frontend developers, backend engineers, and the finance team."
+      },
+      {
+        "questionId": "924955e6-7d8d-4610-8bb2-1a2d10d6f11d",
+        "answerText": "I see feedback as a way to improve both the quality of my work and how I collaborate with others. I try not to take criticism personally. Instead, I focus on understanding the concern, the impact behind it, and what I can do better."
+      },
+      {
+        "questionId": "924955e6-7d8d-4610-8bb2-1a2d10d6f11d",
+        "answerText": "I see feedback as a way to improve both the quality of my work and how I collaborate with others. I try not to take criticism personally. Instead, I focus on understanding the concern, the impact behind it, and what I can do better."
+      },
+      {
+        "questionId": "21bb0d71-a139-43ff-9e29-cc5d430e1559",
+        "answerText": "My long-term career goal is to grow into a role where I can contribute not only as a strong individual developer, but also as someone who helps shape products, systems, and engineering decisions at a larger scale.\n\nOver the years, I’ve developed strong interest in building scalable SaaS products, solving real business problems, and working across both backend and frontend systems. In the long run, I see myself taking on greater ownership — leading projects, mentoring developers, and contributing to architecture and product direction."
+      },
+      {
+        "questionId": "66bda93b-c768-4f9c-b7a7-52df2523a124",
+        "answerText": "Yes.\n\nReact Query (TanStack Query) and Redux Toolkit solve different problems, though there can be some overlap.\n\nMain difference\n\nReact Query is mainly for server state.\nThat means data that comes from an API or backend, such as:\n\nuser profile\n\nproduct list\n\norders\n\ndashboard stats"
+      },
+      {
+        "questionId": "230874bb-22f0-47ee-b02a-2884d833f96e",
+        "answerText": "Yes. My thought process is usually:\n\n1. First, identify what is actually slow\nI would not start by adding memo or useMemo everywhere. I’d first profile the component tree with React DevTools Profiler and check:\n\nwhich components re-render most often,\n\nwhich renders are expensive,\n\nwhether the issue is too many renders, expensive calculations during render, or large DOM output. React’s docs emphasize that memoization is useful only in specific cases, not as a blanket fix."
+      },
+      {
+        "questionId": "c1079005-6975-46a1-ac5b-4be0c6cf3f89",
+        "answerText": "My approach would be to avoid loading, transforming, and rendering the entire dataset at once. For large-data visualizations, I usually combine server-side pagination, client-side caching, and render minimization.\n\nA good mental model is:\n\npagination controls how much data we fetch,\n\ncaching avoids refetching the same slices,\n\nwindowing/aggregation controls how much we render. TanStack Query supports paginated queries and lets you keep previous page data visible while the next page loads, which helps prevent UI flicker during page changes."
+      },
+      {
+        "questionId": "2d3d97a9-104d-4f5f-8161-e8628d755ac3",
+        "answerText": "Yes, I faced a performance issue in a React application while working on a dashboard-like interface where multiple components were rendering data, filters, and summary cards at the same time.\n\nThe problem was that whenever a user changed a filter, the UI felt noticeably slow. There was lag in updating the table and some unrelated components were also re-rendering, which made the page feel heavy."
+      },
+      {
+        "questionId": "c8b973d9-4cf4-430d-b40d-a546b5114b70",
+        "answerText": "Yes, I’ve had to refactor large codebases, especially in SaaS and backend-heavy applications where the initial implementation worked, but over time became harder to maintain as features grew.\n\nOne example was in a NestJS-based application where billing, order handling, and payment logic had grown quite large. Initially, the code worked, but as new requirements came in — things like multiple payment scenarios, subscription changes"
+      },
+      {
+        "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+        "answerText": "I would approach building a reusable UI component library in a structured way, because in a SaaS product the goal is not just to create components that look good, but to create a system that is consistent, scalable, easy to maintain, and fast for teams to use.\n\nMy design process would usually look like this:\n\n1. Start with product and team needs\n\nBefore building components, I would first understand:\n\nwhat kinds of screens the SaaS product has,\n\nwhich UI patterns repeat most often,\n\nwho will use the library,\n\nand how much flexibility teams need."
+      },
+      {
+        "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+        "answerText": "I would approach building a reusable UI component library in a structured way, because in a SaaS product the goal is not just to create components that look good, but to create a system that is consistent, scalable, easy to maintain, and fast for teams to use.\n\nMy design process would usually look like this:\n\n1. Start with product and team needs\n\nBefore building components, I would first understand:\n\nwhat kinds of screens the SaaS product has,\n\nwhich UI patterns repeat most often,\n\nwho will use the library,\n\nand how much flexibility teams need."
+      },
+      {
+        "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+        "answerText": "I would approach building a reusable UI component library in a structured way, because in a SaaS product the goal is not just to create components that look good, but to create a system that is consistent, scalable, easy to maintain, and fast for teams to use.\n\nMy design process would usually look like this:\n\n1. Start with product and team needs\n\nBefore building components, I would first understand:\n\nwhat kinds of screens the SaaS product has,\n\nwhich UI patterns repeat most often,\n\nwho will use the library,\n\nand how much flexibility teams need."
+      }
+    ],
+    "evaluations": [
+      {
+        "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+        "scores": {
+          "technicalRelevance": 4,
+          "completeness": 6,
+          "clarity": 8,
+          "communicationQuality": 7,
+          "confidence": 6,
+          "jdAlignment": 5
+        },
+        "feedback": "The candidate provided a relevant example from their experience but could have been more detailed about their role in the cross-functional team and the technical challenges they faced. They also missed discussing how they ensured everyone's needs were met.",
+        "jdMatchAnalysis": {
+          "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+          "addressedKeywords": [],
+          "missedKeywords": []
+        }
+      },
+      {
+        "questionId": "924955e6-7d8d-4610-8bb2-1a2d10d6f11d",
+        "scores": {
+          "technicalRelevance": 4,
+          "completeness": 6,
+          "clarity": 8,
+          "communicationQuality": 7,
+          "confidence": 8,
+          "jdAlignment": 4
+        },
+        "feedback": "The candidate provided a clear and confident answer on handling feedback and criticism. However, they could have provided more specific examples from their experience as a frontend engineer. The answer could have been more aligned with the required skills for the role.",
+        "jdMatchAnalysis": {
+          "questionId": "924955e6-7d8d-4610-8bb2-1a2d10d6f11d",
+          "addressedKeywords": [],
+          "missedKeywords": [
+            "TypeScript proficiency"
+          ]
+        }
+      },
+      {
+        "questionId": "21bb0d71-a139-43ff-9e29-cc5d430e1559",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 9,
+          "clarity": 8,
+          "communicationQuality": 7,
+          "confidence": 8,
+          "jdAlignment": 7
+        },
+        "feedback": "The candidate's answer is clear and concise, demonstrating a strong interest in growing as a frontend developer. However, there is a slight mismatch between the candidate's skills and the job requirements. The candidate's experience with Next.js, React Query, and Redux Toolkit is not fully utilized in the current role, which might lead to a learning curve.",
+        "jdMatchAnalysis": {
+          "questionId": "21bb0d71-a139-43ff-9e29-cc5d430e1559",
+          "addressedKeywords": [
+            "Strong React.js fundamentals (hooks, lifecycle, state management)",
+            "TypeScript proficiency",
+            "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+            "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+            "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+            "Experience building dashboards or data visualization components",
+            "Understanding of multi-tenant SaaS architecture and security considerations"
+          ],
+          "missedKeywords": [
+            "Experience with data visualization for large datasets",
+            "Familiarity with CI/CD workflows, frontend observability, and error tracking",
+            "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)",
+            "Knowledge of unit/integration testing and code review"
+          ]
+        }
+      },
+      {
+        "questionId": "66bda93b-c768-4f9c-b7a7-52df2523a124",
+        "scores": {
+          "technicalRelevance": 4,
+          "completeness": 6,
+          "clarity": 7,
+          "communicationQuality": 7,
+          "confidence": 6,
+          "jdAlignment": 8
+        },
+        "feedback": "The candidate provided a clear explanation of the differences between React Query and Redux Toolkit, but could have elaborated more on their own experience and the scenarios where each tool would be chosen. They also missed some key points from the job description, such as experience with GraphQL and CI/CD workflows.",
+        "jdMatchAnalysis": {
+          "questionId": "66bda93b-c768-4f9c-b7a7-52df2523a124",
+          "addressedKeywords": [],
+          "missedKeywords": []
+        }
+      },
+      {
+        "questionId": "230874bb-22f0-47ee-b02a-2884d833f96e",
+        "scores": {
+          "technicalRelevance": 9,
+          "completeness": 9,
+          "clarity": 8,
+          "communicationQuality": 8,
+          "confidence": 9,
+          "jdAlignment": 8
+        },
+        "feedback": "The candidate demonstrated a good understanding of React performance optimization. However, they didn't explicitly mention using Next.js features like getStaticProps or getServerSideProps to improve performance. Additionally, they could have elaborated more on how they would implement caching strategies for data visualization components.",
+        "jdMatchAnalysis": {
+          "questionId": "230874bb-22f0-47ee-b02a-2884d833f96e",
+          "addressedKeywords": [
+            "TypeScript proficiency",
+            "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+            "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+            "Experience building dashboards or data visualization components",
+            "Understanding of multi-tenant SaaS architecture and security considerations"
+          ],
+          "missedKeywords": [
+            "Knowledge of unit/integration testing and code review",
+            "Experience with data visualization for large datasets",
+            "Familiarity with CI/CD workflows, frontend observability, and error tracking",
+            "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)"
+          ]
+        }
+      },
+      {
+        "questionId": "c1079005-6975-46a1-ac5b-4be0c6cf3f89",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 9,
+          "clarity": 9,
+          "communicationQuality": 8,
+          "confidence": 9,
+          "jdAlignment": 7
+        },
+        "feedback": "The candidate provided a clear and concise approach to implementing caching and pagination strategies for data visualization components. However, they could have further emphasized the importance of server-side pagination and provided more specific details about the tools they would use. Additionally, they could have better connected their approach to the job description's requirements.",
+        "jdMatchAnalysis": {
+          "questionId": "c1079005-6975-46a1-ac5b-4be0c6cf3f89",
+          "addressedKeywords": [],
+          "missedKeywords": []
+        }
+      },
+      {
+        "questionId": "2d3d97a9-104d-4f5f-8161-e8628d755ac3",
+        "scores": {
+          "technicalRelevance": 6,
+          "completeness": 8,
+          "clarity": 7,
+          "communicationQuality": 6,
+          "confidence": 5,
+          "jdAlignment": 8
+        },
+        "feedback": "The candidate provided a specific example of performance optimization in a React application, but could have gone into more details about the technical implementation. Additionally, they could have addressed some of the required skills more directly, such as Next.js and client-side caching strategies.",
+        "jdMatchAnalysis": {
+          "questionId": "2d3d97a9-104d-4f5f-8161-e8628d755ac3",
+          "addressedKeywords": [],
+          "missedKeywords": []
+        }
+      },
+      {
+        "questionId": "c8b973d9-4cf4-430d-b40d-a546b5114b70",
+        "scores": {
+          "technicalRelevance": 6,
+          "completeness": 4,
+          "clarity": 6,
+          "communicationQuality": 5,
+          "confidence": 6,
+          "jdAlignment": 4
+        },
+        "feedback": "The candidate provided an example of refactoring a large codebase, but it's not directly related to the job description's emphasis on React.js and TypeScript for SaaS applications. They could improve by providing more details about their strategies for improving maintainability and scalability.",
+        "jdMatchAnalysis": {
+          "questionId": "c8b973d9-4cf4-430d-b40d-a546b5114b70",
+          "addressedKeywords": [],
+          "missedKeywords": [
+            "TypeScript proficiency"
+          ]
+        }
+      },
+      {
+        "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 9,
+          "clarity": 8,
+          "communicationQuality": 8,
+          "confidence": 9,
+          "jdAlignment": 9
+        },
+        "feedback": "The candidate provided a clear and structured approach to building a reusable UI component library. They demonstrated a good understanding of the requirements for a SaaS product, including consistency, scalability, and maintainability. However, they could have provided more details on how they would implement the design system and handle accessibility and responsive design.",
+        "jdMatchAnalysis": {
+          "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+          "addressedKeywords": [
+            "Strong React.js fundamentals (hooks, lifecycle, state management)",
+            "TypeScript proficiency",
+            "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+            "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+            "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+            "Experience building dashboards or data visualization components",
+            "Understanding of multi-tenant SaaS architecture and security considerations"
+          ],
+          "missedKeywords": [
+            "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)"
+          ]
+        }
+      },
+      {
+        "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 6,
+          "clarity": 8,
+          "communicationQuality": 9,
+          "confidence": 9,
+          "jdAlignment": 8
+        },
+        "feedback": "The candidate demonstrates a clear understanding of building a reusable UI component library for a SaaS product. However, they could have elaborated more on the product and team needs, and provided more details on how they would approach testing and maintenance of the library.",
+        "jdMatchAnalysis": {
+          "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+          "addressedKeywords": [
+            "Strong React.js fundamentals (hooks, lifecycle, state management)",
+            "TypeScript proficiency",
+            "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+            "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+            "Experience building dashboards or data visualization components",
+            "Understanding of multi-tenant SaaS architecture and security considerations"
+          ],
+          "missedKeywords": [
+            "Knowledge of unit/integration testing and code review",
+            "Experience with data visualization for large datasets",
+            "Familiarity with CI/CD workflows, frontend observability, and error tracking",
+            "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)"
+          ]
+        }
+      },
+      {
+        "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 9,
+          "clarity": 9,
+          "communicationQuality": 9,
+          "confidence": 8,
+          "jdAlignment": 7
+        },
+        "feedback": "The candidate demonstrates a good understanding of building reusable UI component libraries and the importance of scalability, maintainability, and performance. However, they could have provided more specific examples from their experience and emphasized the importance of accessibility and responsive design more explicitly. The candidate's confidence in their approach is evident, but they could have provided more details on their design process and how they would handle potential challenges.",
+        "jdMatchAnalysis": {
+          "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+          "addressedKeywords": [],
+          "missedKeywords": [
+            "Strong React.js fundamentals (hooks, lifecycle, state management)",
+            "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+            "Experience building dashboards or data visualization components",
+            "Understanding of multi-tenant SaaS architecture and security considerations",
+            "Knowledge of unit/integration testing and code review"
+          ]
+        }
+      }
+    ],
+    "report": {
+      "overallScore": 8,
+      "communicationScore": 7,
+      "technicalRelevanceScore": 8,
+      "confidenceClarityScore": 8,
+      "perQuestionFeedback": [
+        {
+          "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+          "questionText": "Can you tell me about a time when you had to work with a cross-functional team to deliver a feature? How did you ensure that everyone's needs were met?",
+          "answerSummary": "The candidate provided a relevant example from their experience but could have been more detailed about their role in the cross-functional team and the technical challenges they faced.",
+          "missingPoints": [
+            "Detailed role in cross-functional team",
+            "Technical challenges faced"
+          ],
+          "idealAnswerGuidance": "Provide a specific example from your experience where you worked with a cross-functional team, highlighting your role and the technical challenges you faced. Emphasize how you ensured everyone's needs were met.",
+          "scores": {
+            "technicalRelevance": 4,
+            "completeness": 6,
+            "clarity": 8,
+            "communicationQuality": 7,
+            "confidence": 6,
+            "jdAlignment": 5
+          },
+          "jdMatchAnalysis": {
+            "questionId": "b76a1683-f30d-4979-a2be-074c2d7256df",
+            "addressedKeywords": [],
+            "missedKeywords": []
+          }
+        },
+        {
+          "questionId": "230874bb-22f0-47ee-b02a-2884d833f96e",
+          "questionText": "Tell me about a time when you encountered a performance issue in a React application. How did you diagnose and resolve the problem?",
+          "answerSummary": "The candidate demonstrated a good understanding of React performance optimization but didn't explicitly mention using Next.js features to improve performance.",
+          "missingPoints": [
+            "Mention of Next.js features",
+            "Caching strategies for data visualization components"
+          ],
+          "idealAnswerGuidance": "Provide a specific example from your experience where you encountered a performance issue in a React application. Emphasize how you diagnosed and resolved the problem, and mention using Next.js features to improve performance. Discuss caching strategies for data visualization components.",
+          "scores": {
+            "technicalRelevance": 9,
+            "completeness": 9,
+            "clarity": 8,
+            "communicationQuality": 8,
+            "confidence": 9,
+            "jdAlignment": 8
+          },
+          "jdMatchAnalysis": {
+            "questionId": "230874bb-22f0-47ee-b02a-2884d833f96e",
+            "addressedKeywords": [
+              "TypeScript proficiency",
+              "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+              "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+              "Experience building dashboards or data visualization components",
+              "Understanding of multi-tenant SaaS architecture and security considerations"
+            ],
+            "missedKeywords": [
+              "Knowledge of unit/integration testing and code review",
+              "Experience with data visualization for large datasets",
+              "Familiarity with CI/CD workflows, frontend observability, and error tracking",
+              "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)"
+            ]
+          }
+        },
+        {
+          "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+          "questionText": "How would you approach building a reusable UI component library for a SaaS product? Can you walk me through your design process?",
+          "answerSummary": "The candidate demonstrated a good understanding of building reusable UI component libraries but could have provided more specific examples from their experience.",
+          "missingPoints": [
+            "Specific examples from experience",
+            "Emphasis on accessibility and responsive design"
+          ],
+          "idealAnswerGuidance": "Provide a clear and structured approach to building a reusable UI component library. Emphasize the importance of accessibility and responsive design, and provide specific examples from your experience.",
+          "scores": {
+            "technicalRelevance": 8,
+            "completeness": 9,
+            "clarity": 8,
+            "communicationQuality": 8,
+            "confidence": 9,
+            "jdAlignment": 9
+          },
+          "jdMatchAnalysis": {
+            "questionId": "e7e59559-1560-4803-b181-352938f204bc",
+            "addressedKeywords": [
+              "Strong React.js fundamentals (hooks, lifecycle, state management)",
+              "TypeScript proficiency",
+              "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+              "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+              "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+              "Experience building dashboards or data visualization components",
+              "Understanding of multi-tenant SaaS architecture and security considerations"
+            ],
+            "missedKeywords": [
+              "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)"
+            ]
+          }
+        }
+      ],
+      "aggregateJDMatch": {
+        "totalKeywords": [
+          "Strong React.js fundamentals (hooks, lifecycle, state management)",
+          "TypeScript proficiency",
+          "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+          "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+          "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+          "Experience building dashboards or data visualization components",
+          "Understanding of multi-tenant SaaS architecture and security considerations",
+          "Knowledge of unit/integration testing and code review",
+          "Experience with data visualization for large datasets",
+          "Familiarity with CI/CD workflows, frontend observability, and error tracking",
+          "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)"
+        ],
+        "coveredKeywords": [
+          "Strong React.js fundamentals (hooks, lifecycle, state management)",
+          "TypeScript proficiency",
+          "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+          "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+          "Good understanding of accessibility (WCAG 2.1 AA) and responsive design",
+          "Experience building dashboards or data visualization components",
+          "Understanding of multi-tenant SaaS architecture and security considerations"
+        ],
+        "uncoveredKeywords": [
+          "Knowledge of unit/integration testing and code review",
+          "Experience with data visualization for large datasets",
+          "Familiarity with CI/CD workflows, frontend observability, and error tracking",
+          "Knowledge of enterprise security standards (SSO, RBAC, SOC 2 compliance)"
+        ],
+        "coveragePercentage": 63.63636363636363
+      },
+      "improvementPlan": {
+        "recommendations": [
+          {
+            "area": "Cross-functional team collaboration",
+            "description": "Improve your ability to work effectively with cross-functional teams by providing specific examples from your experience and highlighting your role and the technical challenges you faced.",
+            "practiceActions": [
+              "Practice working with cross-functional teams",
+              "Seek feedback on your collaboration skills"
+            ]
+          },
+          {
+            "area": "Performance optimization",
+            "description": "Improve your understanding of React performance optimization by explicitly mentioning Next.js features and discussing caching strategies for data visualization components.",
+            "practiceActions": [
+              "Study React performance optimization",
+              "Practice implementing caching strategies"
+            ]
+          },
+          {
+            "area": "Reusable UI component libraries",
+            "description": "Improve your ability to build reusable UI component libraries by providing specific examples from your experience and emphasizing the importance of accessibility and responsive design.",
+            "practiceActions": [
+              "Practice building reusable UI component libraries",
+              "Seek feedback on your design process"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "sessionId": "2068e8df-b8f0-432a-9182-64df00b0c373",
+    "anonymousUserId": "2f3823e5-c1d4-4e70-b365-e4ad86ec9aea",
+    "createdAt": "2026-03-18T17:14:37.389Z",
+    "roleTitle": "Frontend Engineer",
+    "interviewMode": "text",
+    "skillProfile": {
+      "roleTitle": "Frontend Engineer",
+      "keySkills": [
+        {
+          "name": "React.js",
+          "proficiencyIndicator": "advanced",
+          "evidence": "3.5 years of experience building React applications with complex components and migrations to Next.js App Router."
+        },
+        {
+          "name": "TypeScript",
+          "proficiencyIndicator": "advanced",
+          "evidence": "Experience building TypeScript applications with React and reusable component architecture."
+        },
+        {
+          "name": "JavaScript (ES6+)",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Mentioned as a core skill, but specific experience is not detailed."
+        },
+        {
+          "name": "Next.js",
+          "proficiencyIndicator": "advanced",
+          "evidence": "Migrated a project from CRA to Next.js App Router and built a design-system layer with reusable React components."
+        },
+        {
+          "name": "Redux Toolkit",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Implemented Redux in checkout flows, but specific depth is not detailed."
+        },
+        {
+          "name": "React Query",
+          "proficiencyIndicator": "advanced",
+          "evidence": "Introduced caching strategies that reduced duplicate API calls by ~45% and implemented optimistic updates in the Interview Coach UI."
+        },
+        {
+          "name": "Tailwind CSS",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Used Tailwind primitives in building a design-system layer."
+        },
+        {
+          "name": "Jest",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Mentioned as a core skill, but specific experience is not detailed."
+        },
+        {
+          "name": "React Testing Library",
+          "proficiencyIndicator": "intermediate",
+          "evidence": "Mentioned as a core skill, but specific experience is not detailed."
+        },
+        {
+          "name": "Git",
+          "proficiencyIndicator": "beginner",
+          "evidence": "Mentioned as a core skill, but specific experience is not detailed."
+        },
+        {
+          "name": "CI/CD",
+          "proficiencyIndicator": "beginner",
+          "evidence": "Mentioned as a core skill, but specific experience is not detailed."
+        }
+      ],
+      "experienceLevel": "Mid-level (3-6 years of experience)",
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Next.js",
+        "Redux Toolkit",
+        "React Query",
+        "REST APIs",
+        "Jest",
+        "React Testing Library",
+        "Tailwind CSS",
+        "Git",
+        "CI/CD"
+      ],
+      "notableProjects": [
+        "Interview Coach UI",
+        "Component Playground"
+      ],
+      "strengths": [
+        "Performance optimization",
+        "Reusable component architecture",
+        "Accessible UI systems"
+      ],
+      "likelyWeakAreas": [
+        "Backend development and API contracts",
+        "In-depth knowledge of CI/CD pipelines"
+      ]
+    },
+    "jdProfile": {
+      "requiredSkills": [
+        {
+          "name": "Strong React.js fundamentals (hooks, lifecycle, state management)",
+          "priorityWeight": 10
+        },
+        {
+          "name": "TypeScript proficiency for large, mission-critical codebases",
+          "priorityWeight": 9
+        },
+        {
+          "name": "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+          "priorityWeight": 8
+        },
+        {
+          "name": "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+          "priorityWeight": 8
+        },
+        {
+          "name": "Good understanding of accessibility (WCAG 2.1 AA) and responsive design for enterprise users",
+          "priorityWeight": 7
+        },
+        {
+          "name": "Experience building dashboards or data visualization components",
+          "priorityWeight": 7
+        },
+        {
+          "name": "Understanding of multi-tenant SaaS architecture and security considerations",
+          "priorityWeight": 6
+        }
+      ],
+      "seniorityLevel": "Mid-level (2-5 years of experience)",
+      "domainExpectations": [
+        "B2B SaaS",
+        "Analytics",
+        "Enterprise Software"
+      ],
+      "interviewTopicPriorities": [
+        "React.js fundamentals and best practices",
+        "TypeScript and large codebase management",
+        "Performance optimization and Core Web Vitals",
+        "Data visualization and dashboard building",
+        "Accessibility and responsive design",
+        "Multi-tenant SaaS architecture and security considerations",
+        "Testing and CI/CD workflows"
+      ]
+    },
+    "questionPlan": {
+      "questions": [
+        {
+          "id": "a864cb22-317b-4839-8594-3f9615a6e042",
+          "text": "Can you describe a time when you had to work with a cross-functional team to deliver a project, and how did you ensure that the team was aligned with the project goals?",
+          "category": "hr",
+          "orderIndex": 0
+        },
+        {
+          "id": "c66da56b-85f2-41dd-a17f-4d53a1233817",
+          "text": "How do you approach optimizing the performance of a React application, and what strategies would you use to improve Core Web Vitals?",
+          "category": "technical",
+          "orderIndex": 1
+        },
+        {
+          "id": "b21fe67b-c4dc-41a5-a6b3-d5749185755f",
+          "text": "Tell me about a situation where you had to migrate a legacy React application to Next.js, and what were some of the challenges you faced and how did you overcome them?",
+          "category": "situational_behavioral",
+          "orderIndex": 2
+        }
+      ],
+      "hrCount": 1,
+      "technicalCount": 1,
+      "situationalBehavioralCount": 1
+    },
+    "answers": [
+      {
+        "questionId": "a864cb22-317b-4839-8594-3f9615a6e042",
+        "answerText": "I worked on a SaaS billing feature where product, frontend, backend, and finance teams had different expectations. I ensured alignment by breaking down requirements into clear workflows, conducting short sync meetings, and defining API contracts early. This helped everyone stay on the same page and allowed us to deliver the feature on time with minimal rework."
+      },
+      {
+        "questionId": "c66da56b-85f2-41dd-a17f-4d53a1233817",
+        "answerText": "I start by measuring first with React DevTools, Lighthouse, and real-user metrics, then fix the biggest bottlenecks such as unnecessary re-renders, large bundles, and slow API-driven screens. To improve Core Web Vitals, I’d target LCP by optimizing critical resources and images, INP by reducing main-thread work and expensive interactions, and CLS by reserving space for images/components and avoiding unexpected layout shifts."
+      },
+      {
+        "questionId": "b21fe67b-c4dc-41a5-a6b3-d5749185755f",
+        "answerText": "I migrated a legacy React app to Next.js to improve routing, SEO, and overall performance, but one major challenge was restructuring the app from client-side routing into Next.js page-based architecture without breaking existing flows. I handled it by migrating module by module, isolating shared components first, and carefully addressing issues like data fetching, authentication flow, and browser-only code that did not work during server-side rendering."
+      }
+    ],
+    "evaluations": [
+      {
+        "questionId": "a864cb22-317b-4839-8594-3f9615a6e042",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 9,
+          "clarity": 9,
+          "communicationQuality": 8,
+          "confidence": 7,
+          "jdAlignment": 7
+        },
+        "feedback": "The candidate provided a clear example of working with a cross-functional team, but could have emphasized their leadership role more. They demonstrated a good understanding of project alignment, but did not explicitly mention how they ensured the team's technical skills were utilized effectively.",
+        "jdMatchAnalysis": {
+          "questionId": "a864cb22-317b-4839-8594-3f9615a6e042",
+          "addressedKeywords": [],
+          "missedKeywords": []
+        }
+      },
+      {
+        "questionId": "c66da56b-85f2-41dd-a17f-4d53a1233817",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 9,
+          "clarity": 9,
+          "communicationQuality": 8,
+          "confidence": 8,
+          "jdAlignment": 9
+        },
+        "feedback": "The candidate provided a clear and comprehensive answer to the question, demonstrating a good understanding of optimizing React application performance and improving Core Web Vitals. However, they could have provided more specific examples from their experience.",
+        "jdMatchAnalysis": {
+          "questionId": "c66da56b-85f2-41dd-a17f-4d53a1233817",
+          "addressedKeywords": [],
+          "missedKeywords": []
+        }
+      },
+      {
+        "questionId": "b21fe67b-c4dc-41a5-a6b3-d5749185755f",
+        "scores": {
+          "technicalRelevance": 8,
+          "completeness": 9,
+          "clarity": 8,
+          "communicationQuality": 7,
+          "confidence": 8,
+          "jdAlignment": 9
+        },
+        "feedback": "The candidate provided a clear and well-structured answer to the question, demonstrating their experience with migrating a legacy React application to Next.js. However, they could improve their communication quality by providing more specific examples and metrics to support their claims. Additionally, they could demonstrate a deeper understanding of multi-tenant SaaS architecture and security considerations.",
+        "jdMatchAnalysis": {
+          "questionId": "b21fe67b-c4dc-41a5-a6b3-d5749185755f",
+          "addressedKeywords": [
+            "Strong React.js fundamentals (hooks, lifecycle, state management)",
+            "TypeScript proficiency for large, mission-critical codebases",
+            "Good understanding of accessibility (WCAG 2.1 AA) and responsive design for enterprise users",
+            "Experience building dashboards or data visualization components",
+            "Understanding of multi-tenant SaaS architecture and security considerations"
+          ],
+          "missedKeywords": []
+        }
+      }
+    ],
+    "report": {
+      "overallScore": 8,
+      "communicationScore": 8,
+      "technicalRelevanceScore": 8,
+      "confidenceClarityScore": 8,
+      "perQuestionFeedback": [
+        {
+          "questionId": "a864cb22-317b-4839-8594-3f9615a6e042",
+          "questionText": "Can you describe a time when you had to work with a cross-functional team to deliver a project, and how did you ensure that the team was aligned with the project goals?",
+          "answerSummary": "The candidate provided a clear example of working with a cross-functional team, but could have emphasized their leadership role more.",
+          "missingPoints": [
+            "Leadership role in the project",
+            "Explicit mention of team's technical skills utilization"
+          ],
+          "idealAnswerGuidance": "Provide a clear example of working with a cross-functional team, emphasize your leadership role, and explicitly mention how you ensured the team's technical skills were utilized effectively.",
+          "scores": {
+            "technicalRelevance": 8,
+            "completeness": 9,
+            "clarity": 9,
+            "communicationQuality": 8,
+            "confidence": 7,
+            "jdAlignment": 7
+          },
+          "jdMatchAnalysis": {
+            "questionId": "a864cb22-317b-4839-8594-3f9615a6e042",
+            "addressedKeywords": [],
+            "missedKeywords": []
+          }
+        },
+        {
+          "questionId": "c66da56b-85f2-41dd-a17f-4d53a1233817",
+          "questionText": "How do you approach optimizing the performance of a React application, and what strategies would you use to improve Core Web Vitals?",
+          "answerSummary": "The candidate provided a clear and comprehensive answer, but could have provided more specific examples from their experience.",
+          "missingPoints": [
+            "More specific examples from experience",
+            "Explicit mention of metrics or performance improvements"
+          ],
+          "idealAnswerGuidance": "Provide more specific examples from your experience, and explicitly mention metrics or performance improvements you've achieved in the past.",
+          "scores": {
+            "technicalRelevance": 8,
+            "completeness": 9,
+            "clarity": 9,
+            "communicationQuality": 8,
+            "confidence": 8,
+            "jdAlignment": 9
+          },
+          "jdMatchAnalysis": {
+            "questionId": "c66da56b-85f2-41dd-a17f-4d53a1233817",
+            "addressedKeywords": [],
+            "missedKeywords": []
+          }
+        },
+        {
+          "questionId": "b21fe67b-c4dc-41a5-a6b3-d5749185755f",
+          "questionText": "Tell me about a situation where you had to migrate a legacy React application to Next.js, and what were some of the challenges you faced and how did you overcome them?",
+          "answerSummary": "The candidate provided a clear and well-structured answer, but could improve their communication quality and demonstrate a deeper understanding of multi-tenant SaaS architecture and security considerations.",
+          "missingPoints": [
+            "More specific examples and metrics",
+            "Deeper understanding of multi-tenant SaaS architecture and security considerations"
+          ],
+          "idealAnswerGuidance": "Provide more specific examples and metrics to support your claims, and demonstrate a deeper understanding of multi-tenant SaaS architecture and security considerations.",
+          "scores": {
+            "technicalRelevance": 8,
+            "completeness": 9,
+            "clarity": 8,
+            "communicationQuality": 7,
+            "confidence": 8,
+            "jdAlignment": 9
+          },
+          "jdMatchAnalysis": {
+            "questionId": "b21fe67b-c4dc-41a5-a6b3-d5749185755f",
+            "addressedKeywords": [
+              "Strong React.js fundamentals (hooks, lifecycle, state management)",
+              "TypeScript proficiency for large, mission-critical codebases",
+              "Good understanding of accessibility (WCAG 2.1 AA) and responsive design for enterprise users",
+              "Experience building dashboards or data visualization components",
+              "Understanding of multi-tenant SaaS architecture and security considerations"
+            ],
+            "missedKeywords": []
+          }
+        }
+      ],
+      "aggregateJDMatch": {
+        "totalKeywords": [
+          "Strong React.js fundamentals (hooks, lifecycle, state management)",
+          "TypeScript proficiency for large, mission-critical codebases",
+          "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+          "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards",
+          "Good understanding of accessibility (WCAG 2.1 AA) and responsive design for enterprise users",
+          "Experience building dashboards or data visualization components",
+          "Understanding of multi-tenant SaaS architecture and security considerations"
+        ],
+        "coveredKeywords": [
+          "Strong React.js fundamentals (hooks, lifecycle, state management)",
+          "TypeScript proficiency for large, mission-critical codebases",
+          "Good understanding of accessibility (WCAG 2.1 AA) and responsive design for enterprise users",
+          "Experience building dashboards or data visualization components",
+          "Understanding of multi-tenant SaaS architecture and security considerations"
+        ],
+        "uncoveredKeywords": [
+          "Experience with Next.js, REST API integration, GraphQL, and client-side caching strategies",
+          "Knowledge of testing tools (Jest, React Testing Library) with test coverage standards"
+        ],
+        "coveragePercentage": 71.42857142857143
+      },
+      "improvementPlan": {
+        "recommendations": [
+          {
+            "area": "Leadership and Communication",
+            "description": "Develop your leadership skills and explicitly mention your role in cross-functional teams. Improve your communication quality by providing more specific examples and metrics to support your claims.",
+            "practiceActions": [
+              "Practice providing clear and concise examples in your answers",
+              "Develop your leadership skills through training or mentorship",
+              "Improve your communication quality by providing more specific examples and metrics"
+            ]
+          },
+          {
+            "area": "Technical Knowledge and Experience",
+            "description": "Develop a deeper understanding of multi-tenant SaaS architecture and security considerations. Provide more specific examples from your experience and explicitly mention metrics or performance improvements you've achieved in the past.",
+            "practiceActions": [
+              "Research and learn about multi-tenant SaaS architecture and security considerations",
+              "Practice providing more specific examples from your experience",
+              "Develop your skills in metrics and performance improvements"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]
