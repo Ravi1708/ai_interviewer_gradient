@@ -51,6 +51,19 @@ interface FinalReportInput {
 	}>
 }
 
+interface TranscriptionInput {
+	buffer: Buffer
+	filename: string
+	mimeType: string
+}
+
+interface AudioTranscriptionResponse {
+	text?: string
+	error?: {
+		message?: string
+	}
+}
+
 const DEFAULT_BASE_URL = "https://inference.do-ai.run/v1"
 
 @Injectable()
@@ -59,6 +72,9 @@ export class DigitalOceanGradientService {
 	private readonly apiKey: string
 	private readonly baseUrl: string
 	private readonly model: string
+	private readonly transcriptionBaseUrl: string
+	private readonly transcriptionApiKey: string
+	private readonly transcriptionModel: string
 	private readonly agentId?: string
 	private readonly mode: "agent" | "inference"
 
@@ -69,6 +85,16 @@ export class DigitalOceanGradientService {
 		this.mode = this.detectMode(configuredBaseUrl)
 		this.baseUrl = this.normalizeBaseUrl(configuredBaseUrl, this.mode)
 		this.model = this.normalizeModelId(process.env.DO_GRADIENT_MODEL?.trim() ?? "")
+		this.transcriptionBaseUrl = this.normalizeTranscriptionBaseUrl(
+			process.env.DO_GRADIENT_TRANSCRIPTION_BASE_URL?.trim() ||
+				(this.mode === "agent" ? DEFAULT_BASE_URL : configuredBaseUrl),
+		)
+		this.transcriptionApiKey =
+			process.env.DO_GRADIENT_TRANSCRIPTION_API_KEY?.trim() || this.apiKey
+		this.transcriptionModel = this.normalizeModelId(
+			process.env.DO_GRADIENT_TRANSCRIPTION_MODEL?.trim() ||
+				"gpt-4o-mini-transcribe",
+		)
 		this.agentId = process.env.DO_GRADIENT_AGENT_ID?.trim() || undefined
 
 		if (!this.apiKey) {
@@ -184,6 +210,63 @@ export class DigitalOceanGradientService {
 		)
 	}
 
+	async transcribeAudio(input: TranscriptionInput): Promise<string> {
+		const endpoint = `${this.transcriptionBaseUrl}/audio/transcriptions`
+		const formData = new FormData()
+		const bytes = new Uint8Array(input.buffer)
+		formData.append(
+			"file",
+			new Blob([bytes], { type: input.mimeType }),
+			input.filename,
+		)
+		formData.append("model", this.transcriptionModel)
+
+		const response = await fetch(endpoint, {
+			method: "POST",
+			headers: {
+				Authorization: `Bearer ${this.transcriptionApiKey}`,
+			},
+			body: formData,
+		}).catch((error: unknown) => {
+			const message =
+				error instanceof Error ? error.message : "Unknown network error"
+			this.logger.error(`Gradient transcription request failed: ${message}`)
+			throw new HttpException(
+				{ error: "DigitalOcean Gradient request failed for transcribeAnswer" },
+				HttpStatus.BAD_GATEWAY,
+			)
+		})
+
+		const responseText = await response.text().catch(() => "")
+		const payload = this.safeParseTranscriptionResponse(responseText)
+
+		if (!response.ok) {
+			const message =
+				payload.error?.message ||
+				responseText ||
+				`DigitalOcean Gradient returned HTTP ${response.status}`
+			this.logger.error(`Gradient transcription failed: ${message}`)
+			throw new HttpException(
+				{
+					error: `DigitalOcean Gradient request failed for transcribeAnswer: ${message}`,
+				},
+				HttpStatus.BAD_GATEWAY,
+			)
+		}
+
+		const transcript = typeof payload.text === "string" ? payload.text.trim() : ""
+		if (!transcript) {
+			throw new HttpException(
+				{
+					error: "DigitalOcean Gradient returned an empty response for transcribeAnswer",
+				},
+				HttpStatus.BAD_GATEWAY,
+			)
+		}
+
+		return transcript
+	}
+
 	private async requestChatCompletion(
 		taskName: string,
 		messages: ChatMessage[],
@@ -281,6 +364,24 @@ export class DigitalOceanGradientService {
 
 		try {
 			return JSON.parse(responseText) as ChatCompletionResponse
+		} catch {
+			return {
+				error: {
+					message: responseText.trim(),
+				},
+			}
+		}
+	}
+
+	private safeParseTranscriptionResponse(
+		responseText: string,
+	): AudioTranscriptionResponse {
+		if (!responseText.trim()) {
+			return {}
+		}
+
+		try {
+			return JSON.parse(responseText) as AudioTranscriptionResponse
 		} catch {
 			return {
 				error: {
@@ -429,6 +530,23 @@ export class DigitalOceanGradientService {
 		}
 		if (trimmed.endsWith("/v1")) {
 			return trimmed
+		}
+		return `${trimmed}/v1`
+	}
+
+	private normalizeTranscriptionBaseUrl(rawBaseUrl: string): string {
+		const trimmed = rawBaseUrl.replace(/\/+$/, "")
+		if (trimmed.endsWith("/audio/transcriptions")) {
+			return trimmed.slice(0, -"/audio/transcriptions".length)
+		}
+		if (trimmed.endsWith("/v1")) {
+			return trimmed
+		}
+		if (trimmed.endsWith("/chat/completions")) {
+			return `${trimmed.slice(0, -"/chat/completions".length)}/v1`
+		}
+		if (trimmed.endsWith("/v1/chat/completions")) {
+			return trimmed.slice(0, -"/chat/completions".length)
 		}
 		return `${trimmed}/v1`
 	}

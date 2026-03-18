@@ -127,10 +127,10 @@ export class GenerateReportDto {
 	anonymousUserId: string
 
 	@IsString({ message: "interviewMode must be a string" })
-	@IsIn(["text"], {
-		message: "interviewMode must be 'text'",
+	@IsIn(["text", "audio"], {
+		message: "interviewMode must be 'text' or 'audio'",
 	})
-	interviewMode: "text"
+	interviewMode: "text" | "audio"
 
 	@IsArray({ message: "questions must be an array" })
 	@ArrayMinSize(1, { message: "questions must not be empty" })

@@ -1,7 +1,7 @@
 "use client"
 
 interface ModeSelectorProps {
-	onSelectMode: (mode: "text") => void
+	onSelectMode: (mode: "text" | "audio") => void
 }
 
 export default function ModeSelector({ onSelectMode }: ModeSelectorProps) {
@@ -34,6 +34,31 @@ export default function ModeSelector({ onSelectMode }: ModeSelectorProps) {
 					</span>
 					<span className="text-xs text-gray-500 dark:text-gray-400">
 						Type your answers at your own pace
+					</span>
+				</button>
+				<button
+					onClick={() => onSelectMode("audio")}
+					className="flex flex-col items-center gap-2 rounded-lg border-2 border-gray-200 bg-white p-5 transition-colors hover:border-blue-500 hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 dark:border-gray-700 dark:bg-gray-900 dark:hover:border-blue-400 dark:hover:bg-blue-950 dark:focus:ring-offset-gray-950"
+				>
+					<svg
+						className="h-8 w-8 text-blue-600 dark:text-blue-400"
+						fill="none"
+						viewBox="0 0 24 24"
+						stroke="currentColor"
+						aria-hidden="true"
+					>
+						<path
+							strokeLinecap="round"
+							strokeLinejoin="round"
+							strokeWidth={1.5}
+							d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"
+						/>
+					</svg>
+					<span className="text-sm font-semibold text-gray-900 dark:text-white">
+						Audio Interview
+					</span>
+					<span className="text-xs text-gray-500 dark:text-gray-400">
+						Record each answer, review the transcript, then submit
 					</span>
 				</button>
 			</div>

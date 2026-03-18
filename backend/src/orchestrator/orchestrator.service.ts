@@ -6,6 +6,7 @@ import {
 	PlanQuestionsDto,
 	EvaluateAnswerDto,
 	GenerateReportDto,
+	TranscribeAnswerDto,
 } from "../common/dto"
 import { ResumeAnalyzerAgent } from "../agents/resume-analyzer/resume-analyzer.agent"
 import { JDAnalyzerAgent } from "../agents/jd-analyzer/jd-analyzer.agent"
@@ -136,6 +137,36 @@ export class OrchestratorService {
 					dto.questionId,
 				)
 			return { scores, feedback, jdMatchAnalysis }
+		})
+	}
+
+	async transcribeAnswer(
+		dto: TranscribeAnswerDto,
+		file: Express.Multer.File,
+	) {
+		return this.callAgent("Speech-to-Text", async () => {
+			if (!file.buffer || file.buffer.length === 0) {
+				throw new HttpException(
+					{ error: "audio file must not be empty" },
+					HttpStatus.BAD_REQUEST,
+				)
+			}
+
+			const transcript =
+				await this.fileStorageService.transcribeAudio(
+					dto.sessionId,
+					dto.questionId,
+					file,
+				)
+
+			if (!transcript.trim()) {
+				throw new HttpException(
+					{ error: "Transcription returned an empty transcript" },
+					HttpStatus.BAD_GATEWAY,
+				)
+			}
+
+			return { transcript }
 		})
 	}
 

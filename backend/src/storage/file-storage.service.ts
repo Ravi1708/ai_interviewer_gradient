@@ -1,11 +1,16 @@
 import { Injectable, Logger, OnModuleInit } from "@nestjs/common"
 import * as fs from "fs"
 import * as path from "path"
+import { DigitalOceanGradientService } from "../digitalocean-gradient/digitalocean-gradient.service"
 
 @Injectable()
 export class FileStorageService implements OnModuleInit {
 	private readonly logger = new Logger(FileStorageService.name)
 	private readonly localUploadsDir = path.join(process.cwd(), "uploads")
+
+	constructor(
+		private readonly gradientService: DigitalOceanGradientService,
+	) {}
 
 	async onModuleInit() {
 		await fs.promises.mkdir(this.localUploadsDir, { recursive: true })
@@ -41,6 +46,28 @@ export class FileStorageService implements OnModuleInit {
 		this.ensureLocalDir(fullPath)
 		await fs.promises.writeFile(fullPath, content)
 		return `local://${relativePath}`
+	}
+
+	async transcribeAudio(
+		sessionId: string,
+		questionId: string,
+		file: Express.Multer.File,
+	): Promise<string> {
+		const tempRef = await this.storeAudio(
+			sessionId,
+			file.buffer,
+			Date.now(),
+		)
+
+		try {
+			return await this.gradientService.transcribeAudio({
+				buffer: file.buffer,
+				filename: this.buildAudioFilename(questionId, file.originalname),
+				mimeType: file.mimetype || "audio/webm",
+			})
+		} finally {
+			await this.deleteFiles([tempRef])
+		}
 	}
 
 	async downloadFile(fileRef: string): Promise<Buffer> {
@@ -81,5 +108,10 @@ export class FileStorageService implements OnModuleInit {
 			return fileRef.slice("local://".length)
 		}
 		return fileRef
+	}
+
+	private buildAudioFilename(questionId: string, originalName?: string): string {
+		const extension = path.extname(originalName || "") || ".webm"
+		return `question-${questionId}${extension}`
 	}
 }

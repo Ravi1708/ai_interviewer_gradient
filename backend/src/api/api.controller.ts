@@ -21,6 +21,7 @@ import {
 	PlanQuestionsDto,
 	EvaluateAnswerDto,
 	GenerateReportDto,
+	TranscribeAnswerDto,
 } from "../common/dto"
 
 const uuidPipe = new ParseUUIDPipe({
@@ -63,6 +64,21 @@ export class ApiController {
 	@Post("evaluate-answer")
 	async evaluateAnswer(@Body() dto: EvaluateAnswerDto) {
 		return this.orchestrator.evaluateAnswer(dto)
+	}
+
+	@Post("transcribe-answer")
+	@UseInterceptors(FileInterceptor("audio"))
+	async transcribeAnswer(
+		@UploadedFile() file: Express.Multer.File,
+		@Body() dto: TranscribeAnswerDto,
+	) {
+		if (!file || !file.buffer || file.size === 0) {
+			throw new HttpException(
+				{ error: "audio file is required" },
+				HttpStatus.BAD_REQUEST,
+			)
+		}
+		return this.orchestrator.transcribeAnswer(dto, file)
 	}
 
 	@Post("generate-report")

@@ -35,7 +35,7 @@ export interface InterviewState {
 
 	// Interview session fields
 	sessionId: string | null
-	interviewMode: "text" | null
+	interviewMode: "text" | "audio" | null
 	consentGiven: boolean
 	jdMatchAnalyses: JDMatchAnalysis[]
 	enhancedSkillProfile: EnhancedSkillProfile | null

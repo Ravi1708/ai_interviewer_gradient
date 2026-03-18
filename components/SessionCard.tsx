@@ -66,7 +66,7 @@ export default function SessionCard({
 							variant="secondary"
 							className="bg-blue-100 text-blue-800 hover:bg-blue-100 dark:bg-blue-900/30 dark:text-blue-300 dark:hover:bg-blue-900/30"
 						>
-							⌨️ Text
+							{session.interviewMode === "audio" ? "🎤 Audio" : "⌨️ Text"}
 						</Badge>
 					</div>
 					<div className="text-right">
@@ -109,9 +109,8 @@ export default function SessionCard({
 					<DialogHeader>
 						<DialogTitle>Delete Session?</DialogTitle>
 						<DialogDescription>
-							This will permanently remove this session, including all
-							associated audio files and resume data. This action cannot be
-							undone.
+							This will permanently remove this session and its associated
+							resume and report data. This action cannot be undone.
 						</DialogDescription>
 					</DialogHeader>
 					<DialogFooter className="mt-4 gap-2 sm:gap-0">

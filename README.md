@@ -15,14 +15,14 @@ This project helps candidates practice for real interviews with AI-led prompts, 
 - **UI Components**: Shadcn UI + Base UI
 - **State**: React Query
 - **Icons**: Lucide React
-- **Audio**: Socket.io-client for real-time voice sessions
+- **Real-time**: Socket.io-client for audio transcription
 
 ### Backend
 
 - **Framework**: NestJS
 - **AI Integration**: DigitalOcean Gradient AI
 - **Storage**: File system for resume uploads and session data
-- **Real-time**: Socket.io for voice session communication
+- **Audio Processing**: Speech-to-text via DigitalOcean Gradient
 
 ## Project Structure
 
@@ -36,10 +36,12 @@ This project helps candidates practice for real interviews with AI-led prompts, 
 │   │   ├── generate-report/
 │   │   ├── plan-questions/
 │   │   ├── sessions/
+│   │   ├── transcribe-answer/
 │   │   └── upload-resume/
 │   ├── history/           # Interview history page
 │   ├── input/             # Resume/JD input page
 │   ├── interview/         # Live interview interface
+│   │   └── voice/         # Voice interview (deprecated)
 │   ├── questions/         # Question review page
 │   └── report/            # Performance report page
 ├── backend/               # NestJS backend
@@ -56,7 +58,7 @@ This project helps candidates practice for real interviews with AI-led prompts, 
 │   │   ├── health/        # Health check endpoints
 │   │   ├── orchestrator/  # Interview orchestration
 │   │   └── storage/       # File and session storage
-│   └── uploads/           # Uploaded resumes
+│   └── uploads/           # Uploaded resumes and audio
 ├── components/            # Shared React components
 └── public/                # Static assets
 ```
@@ -67,7 +69,7 @@ This project helps candidates practice for real interviews with AI-led prompts, 
 
 - Node.js 20+
 - npm or pnpm
-- Python 3.8+ (for uv/uvx if using MCP servers)
+- DigitalOcean Gradient API key
 
 ### Installation
 
@@ -90,22 +92,16 @@ pnpm install
 
 3. Set up environment variables:
 
-Create a `.env.local` file in the root directory:
-
-```env
-# Frontend (optional - for direct API access)
-NEXT_PUBLIC_API_URL=http://localhost:3001
-```
-
 Create a `.env` file in the `backend` directory:
 
 ```env
-# Backend configuration
-PORT=3001
-# AI/Gradient configuration
 DO_GRADIENT_API_KEY=your-gradient-api-key
 DO_GRADIENT_BASE_URL=your-digitalocean-gradient-base-url
 DO_GRADIENT_MODEL=your-modal-name
+DO_GRADIENT_TRANSCRIPTION_BASE_URL=your-digitalocean-gradient-transcription-base-url
+DO_GRADIENT_TRANSCRIPTION_API_KEY=transcription-api-key
+DO_GRADIENT_TRANSCRIPTION_MODEL=transcription-modal
+PORT=3001
 ```
 
 4. Run the development servers:
@@ -148,7 +144,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 - Realistic question-and-answer experience
 - Room for follow-up prompts and deeper probing
-- Voice-based interaction support
+- Text-based interaction (primary mode)
 
 ### 5. Answer Evaluation
 
@@ -163,6 +159,12 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - JD coverage analysis
 - Concrete improvement directions
 
+### 7. Audio Transcription
+
+- Upload audio recordings of interview answers
+- Automatic speech-to-text conversion via DigitalOcean Gradient
+- Transcribed answers are evaluated like text responses
+
 ## API Endpoints
 
 ### Interview Operations
@@ -173,12 +175,14 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - `POST /api/plan-questions` - Plan interview flow
 - `POST /api/evaluate-answer` - Evaluate candidate answer
 - `POST /api/generate-report` - Generate final report
+- `POST /api/transcribe-answer` - Transcribe audio to text
 
 ### Session Management
 
 - `POST /api/sessions` - Create new interview session
 - `GET /api/sessions/:sessionId` - Get session details
 - `POST /api/upload-resume` - Upload resume file
+- `DELETE /api/sessions/:sessionId` - Delete interview session
 
 ## AI Agents
 
@@ -189,6 +193,22 @@ The backend uses modular AI agents for different tasks:
 - **Question Planner**: Creates interview question sequences
 - **Evaluation Agent**: Scores and evaluates candidate answers
 - **Feedback Coach**: Generates actionable improvement suggestions
+
+## Voice Interview Status
+
+**Note**: The voice interview feature using Google Gemini Live API has been removed. The application now focuses on text-based interviews with optional audio transcription.
+
+### Removed Components
+
+- Voice interview WebSocket endpoints (`/api/voice-session/*`)
+- Voice interview page (`/interview/voice`)
+- LiveInterviewAgent backend service
+- GoogleGenAI client initialization
+- Voice-specific React hooks (`useVoiceAudio`, `useVoiceInterviewFlow`, `useVoiceTranscript`)
+
+### Audio Transcription
+
+Audio is still supported through the `/api/transcribe-answer` endpoint, which converts uploaded audio files to text using DigitalOcean Gradient's transcription service.
 
 ## Deployment
 

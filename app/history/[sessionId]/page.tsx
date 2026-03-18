@@ -108,7 +108,7 @@ export default function SessionDetailPage() {
 						</h1>
 						<p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
 							{sessionDate} ·{" "}
-							{session.interviewMode === "text" ? "⌨️ Text" : "🎤 Voice"}{" "}
+							{session.interviewMode === "text" ? "⌨️ Text" : "🎤 Audio"}{" "}
 							Interview
 						</p>
 					</div>

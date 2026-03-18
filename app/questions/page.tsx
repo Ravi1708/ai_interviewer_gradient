@@ -101,7 +101,7 @@ export default function QuestionsPreviewPage() {
 		setPlanQuestions([])
 	}
 
-	function handleModeSelect(mode: "text") {
+	function handleModeSelect(mode: "text" | "audio") {
 		setState({ interviewMode: mode })
 		router.push("/interview")
 	}

@@ -51,16 +51,16 @@ export default function ConsentDialog({
 					</div>
 					<ul className="list-inside list-disc space-y-1">
 						<li>
-							Your microphone audio is streamed to the AI
-							interviewer in real time
+							Your microphone audio is recorded only when you
+							choose to answer a question
 						</li>
 						<li>
-							Audio is processed for transcription and is not
-							stored permanently
+							Each recording is sent for transcription and is not
+							retained after processing
 						</li>
 						<li>
-							You can mute your microphone at any time during the
-							interview
+							You can stop or retry a recording before submitting
+							your answer
 						</li>
 						<li>
 							You can delete the entire session and all associated

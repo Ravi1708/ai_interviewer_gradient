@@ -210,7 +210,7 @@ export interface SessionRecord {
 	anonymousUserId: string
 	createdAt: string // ISO 8601
 	roleTitle: string
-	interviewMode: "text"
+	interviewMode: "text" | "audio"
 	skillProfile: EnhancedSkillProfile
 	jdProfile: JDProfile
 	questionPlan: QuestionPlan
@@ -226,7 +226,7 @@ export interface SessionSummary {
 	createdAt: string
 	roleTitle: string
 	overallScore: number
-	interviewMode: "text"
+	interviewMode: "text" | "audio"
 }
 
 // ============================================================
@@ -286,7 +286,7 @@ export interface QuestionWithAnswer {
 export interface EnhancedGenerateReportRequest {
 	sessionId: string
 	anonymousUserId: string
-	interviewMode: "text"
+	interviewMode: "text" | "audio"
 	questions: QuestionWithAnswer[]
 	evaluations: EnhancedEvaluation[]
 	skillProfile: EnhancedSkillProfile
@@ -300,6 +300,17 @@ export interface EnhancedGenerateReportRequest {
 }
 export interface EnhancedGenerateReportResponse {
 	report: EnhancedFeedbackReport
+}
+
+// POST /api/transcribe-answer
+export interface TranscribeAnswerRequest {
+	sessionId: string
+	questionId: string
+	audio: Blob
+}
+
+export interface TranscribeAnswerResponse {
+	transcript: string
 }
 
 // GET /api/sessions
